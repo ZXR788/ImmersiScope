@@ -1,0 +1,24 @@
+ImmersiScope 交付版
+
+这台 Mac 没有另装 Python也可演示。
+
+1 完整解压，不要只取 web/index.html。
+2 双击 start.command。它会查找已有 Node 或 VS Code 自带运行环境。
+3 浏览器会自动打开，实际地址以终端显示为准；端口占用会自动避让。
+4 保持终端窗口开启；结束时按 Control+C。
+
+双击未启动时，在 VS Code 中打开本文件夹，选择“终端 → 新建终端”：
+bash ./start.command
+
+已有 Node：node start.js
+已有 Python：python3 start.py
+Windows：start.bat（本次在 macOS 实机验证，未作 Windows 实机验证）
+
+演示不需要 pip、npm install、GPU 或模型下载。
+
+正式报告：docs/实验报告.docx
+完整说明：README.md
+真实界面图：screenshots/
+交付检查：results/release_validation.json
+
+建议先打开首页，再体验全景与语义辅助，最后展开主观评分详情。

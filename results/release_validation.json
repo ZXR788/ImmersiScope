@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "date_local": "2026-12-10",
+  "platform": "macOS; VS Code bundled Node v24.22.3; local Chrome headless",
+  "checks": {
+    "launch_without_separate_python_or_node": "PASS: PATH=/usr/bin:/bin bash start.command uses VS Code runtime",
+    "clean_zip_extraction": "PASS: CRC, SHA256 and four-page browser smoke from clean extraction",
+    "data_integrity": "PASS: 6600 ratings, 237 baseline images, 6480 robustness rows, 2160 negatives, 8640 policy rows, 162 viewport conditions, 3636 referenced assets",
+    "image_decode": "PASS: 3637 web PNG/JPEG images decoded and verified",
+    "statistics_recomputed": "PASS: experience.json and robustness_summary.json equal fresh recomputation from supplied raw inputs",
+    "browser_interactions": "PASS: details in browser_release_qa.json; external requests blocked",
+    "mobile_layout": "PASS: all four pages at width 390, no horizontal overflow",
+    "report_visual_review": "PASS: 18 pages rendered and inspected; 12 actual UI figures; no orphan page or clipped table",
+    "documentation": "README, launch instructions, report and demonstration guide aligned with final UI"
+  },
+  "limits": [
+    "Windows launcher supplied but not tested on Windows",
+    "Browser performance is not an exclusive GPU benchmark",
+    "No new GPU inference during release packaging; existing real experiment outputs retained"
+  ]
+}

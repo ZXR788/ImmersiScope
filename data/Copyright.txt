@@ -1,0 +1,7 @@
+Performance Evaluation of Objective Quality Assessment Methods for Omnidirectional Images Under Emerging Compressions
+Copyright(c) December 2023
+Authors: Marek Šimka, Ladislav Polák, Martin Novotný, Jan Kufa, Karel Fliegel
+Brno University of Technology (BUT) and Czech Technical University in Prague (CTU), Czech Republic
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+
+本文件依据原压缩包 Copyright.txt 保留文字内容。网页元数据标记 CC BY-SA 4.0，与包内不同；本项目按更严格的非商业限制使用。

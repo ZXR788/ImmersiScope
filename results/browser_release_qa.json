@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "browser": "Local Chrome headless; SwiftShader for WebGL",
+  "external_network": "blocked during all browser tests",
+  "checks": [
+    "Overview, all headline values, disclosure, filters, keyboard scatter, deep link and both score downloads",
+    "WebGL, keyboard, drag, wheel, FoV, three quality modes, auto/reset, fullscreen, trace selection and JSON log",
+    "Both semantic datasets, sample/condition/query/threshold/overlay/alpha, curves, policy anchor and three downloads",
+    "Baseline 237 samples, three methods, aligned perturbation, alpha, fullscreen and both downloads",
+    "390px mobile layout for all four pages"
+  ],
+  "errors": [],
+  "mobile": [
+    {
+      "page": "index.html",
+      "overflow": false
+    },
+    {
+      "page": "panorama.html",
+      "overflow": false
+    },
+    {
+      "page": "lab.html",
+      "overflow": false
+    },
+    {
+      "page": "semantic.html",
+      "overflow": false
+    }
+  ],
+  "screenshots": "Actual screenshots captured from the release folder on port 8086"
+}

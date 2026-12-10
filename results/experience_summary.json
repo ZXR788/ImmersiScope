@@ -1,0 +1,68 @@
+{
+  "source": "https://zenodo.org/records/10422786",
+  "n_stimuli": 100,
+  "n_raters": 66,
+  "labs": {
+    "CTU": 30,
+    "BUT": 36
+  },
+  "rating_scale": [
+    1,
+    5
+  ],
+  "bootstrap": 10000,
+  "seed": 2026,
+  "max_mos_reconstruction_error": 0.0459090909090909,
+  "n_mos_discrepancies": 52,
+  "pearson": 0.9662427693892404,
+  "spearman": 0.9527052792076943,
+  "pearson_without_references": 0.9653785781568885,
+  "mean_lab_difference": 0.3222222222222222,
+  "mean_lab_difference_ci95": [
+    0.14260138888888893,
+    0.49794583333333325
+  ],
+  "split_half_corrected_median": 0.9914899556915086,
+  "split_half_corrected_interval": [
+    0.988599896186356,
+    0.9936653934395042
+  ],
+  "scene_results": [
+    {
+      "scene": "02_hokkaido",
+      "n": 20,
+      "mean_mos": 2.915151515151515,
+      "mean_lab_difference": 0.25083333333333335,
+      "pearson": 0.9460360381466663
+    },
+    {
+      "scene": "biscayne",
+      "n": 20,
+      "mean_mos": 3.2954545454545454,
+      "mean_lab_difference": 0.2727777777777777,
+      "pearson": 0.9719679335636724
+    },
+    {
+      "scene": "flowers",
+      "n": 20,
+      "mean_mos": 3.6318181818181814,
+      "mean_lab_difference": 0.5655555555555558,
+      "pearson": 0.9570665117120263
+    },
+    {
+      "scene": "telescope",
+      "n": 20,
+      "mean_mos": 3.0522727272727277,
+      "mean_lab_difference": 0.3005555555555556,
+      "pearson": 0.9874638682361339
+    },
+    {
+      "scene": "trains",
+      "n": 20,
+      "mean_mos": 3.550757575757576,
+      "mean_lab_difference": 0.22138888888888886,
+      "pearson": 0.9781840209797288
+    }
+  ],
+  "method_note": "MOS CI: stratified rater bootstrap; paired global lab bias CI resamples entire rater profiles, preserving repeated stimuli. Split-half interval is variability across partitions, not a population CI. No causal codec comparison without bitrate matching."
+}
