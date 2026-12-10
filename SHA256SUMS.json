@@ -1,13 +1,12 @@
 {
   "algorithm": "SHA256",
   "files": {
-    "README.md": "19a913455084ed36faa6f78035efa681e4d8000e338e42edbd0d3fe4c40be9d4",
+    "README.md": "dfca5892e471e03125bc1e34427282b6ad08397edbe739097f7e84a23d0117b4",
     "data/CTU_Subject_1_All.txt": "c8557b4e9d97b5b117b984e2aa725d1826d6111dc728e835a3f32c0ac2dded63",
     "data/Copyright.txt": "11941b09d8f680ca745ed214a1955066a201803cbbcb4e4ad84b6b52963e9f87",
     "data/SubjectiveScores_BUT+CTU.xlsx": "b7a2fbd293bfadf93ed67e65c5a749d9c469458fad3d8967fe4a4523c844e4c9",
-    "docs/DATA_SOURCES.txt": "e062f82247e7b54d925dea5a8941888aa95d6eaf3e4c5c2435682f88d1c812d3",
+    "docs/DATA_SOURCES.txt": "a11d472a0d9d8ae6f5b12622330b1b93f59cce10d5b1aca2eb8c64d5cdcee2f0",
     "docs/实验报告.docx": "b27b466b389a8768969d302ea49c714b1ed8f2fcd6aa5c7b07af612657f92392",
-    "docs/演示与答辩指南.txt": "29b17ff7b753a125a9c017a053f874ad6fac5cd1ce9a09a694daed26dd6cac47",
     "requirements-core.txt": "e2b1a69561aa7d61e84419fd0cc83d533bfad2ea23ea31ae964f0dcbe37342d6",
     "requirements-report.txt": "d5b659fe0f702623f7dae561506a3df549d4f402f5a8b7bd599e794a0e223993",
     "requirements.txt": "38384e4cc0c7043bdab8bd5fb9130688ec0aa37ea54ced0ff2734d5eb4d872b6",
@@ -3704,6 +3703,6 @@
     "web/viewport_assets/y60_p25_resize64_sky.png": "294567ca2e267866438611bf119899d5fc14434b371d43446519c87efdf2ee8b",
     "web/viewport_assets/y60_p25_resize64_water.png": "e9c9ec9c22f9fad69ee68b91208ec2d02943a95a89440a17e698ca56c89d6773",
     "web/viewports.json": "0a5f92ede59614297d9b53fabf988b520af9a4487c7ada7ff3576ca60eceedb6",
-    "开始使用.txt": "0de8175a0ca7c6e2010949e2c5f56b0758f60a8a5b14f1cfa5b12d7af3624745"
+    "开始使用.txt": "70e7e03506621a5c5afba417d5324444d1c0295def0c10d06520c7ff5f9a040f"
   }
 }

@@ -1,10 +1,9 @@
 数据来源：PASCAL VOC 2012 官方语义分割 validation，现有服务器副本。
 官方主页：https://www.robots.ox.ac.uk/~vgg/projects/pascal/VOC/voc2012/
-图像来自 Flickr 和 MSRC 等来源；公开可获取不等同于统一开放许可。项目内低分辨率样本用于课程研究演示，原图版权归原权利人；不得将本包作为可自由商业再分发的数据集。
+图像来自 Flickr 和 MSRC 等来源；公开可获取不等同于统一开放许可。
 CLIPSeg 论文：https://arxiv.org/abs/2112.10003
 模型：https://huggingface.co/CIDAS/clipseg-rd64-refined
 理论背景：https://pmc.ncbi.nlm.nih.gov/articles/PMC2781884/
-本项目未修改模型权重，未声称提出新分割网络。
 
 核心主观数据
 Šimka, Marek; Polák, Ladislav; Novotný, Martin; Kufa, Jan; Fliegel, Karel.
@@ -13,7 +12,7 @@ https://zenodo.org/records/10422786
 关联论文 DOI 10.1109/ACCESS.2024.3478793
 原文件 Dataset.zip 包含 SubjectiveScores_BUT+CTU.xlsx、Data_CTU.zip、Copyright.txt。
 本包包含原始评分表和 CTU_Subject_1_All.txt；其余参与者行为文件未纳入分析。
-公开评分是原作者收集，本项目只进行二次分析，不将其宣称为自己招募的参与者。
+公开评分是原作者收集，本项目只进行二次分析。
 原始版权说明 CC BY-NC-SA 4.0，保留于 data/Copyright.txt；网页元数据另标 CC BY-SA 4.0。
 
 演示全景
